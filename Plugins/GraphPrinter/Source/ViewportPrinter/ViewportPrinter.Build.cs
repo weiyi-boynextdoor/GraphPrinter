@@ -23,6 +23,8 @@ public class ViewportPrinter : ModuleRules
 			{
 				"CoreUObject",
 				"UMG",
+				"UMGEditor",
+				"GraphEditor",
 				"Slate",
 				"SlateCore",
 				"Engine",
